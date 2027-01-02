@@ -37,12 +37,14 @@ A geospatial machine-learning study investigating how flood susceptibility model
 
 ## Selected engineering projects
 
+KazWallet, Folio and Relay feature animated highlights captured from their deployed interfaces. [Explore the interactive portfolio previews ↗](https://kazo-portfolio.vercel.app/#engineering-work)
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kaz-wallet.vercel.app/"><img src="https://raw.githubusercontent.com/kazo-ai/kazo-portfolio-public/main/public/assets/previews/wallet-01.jpg" alt="KazWallet home interface" width="100%"></a>
+      <a href="https://kaz-wallet.vercel.app/"><img src="https://raw.githubusercontent.com/kazo-ai/kazo-portfolio/84105c6b3f425b20de136b0d873b334148f39bde/docs/reels/kazwallet-highlight.gif" alt="KazWallet animated highlight reel: orbital landing page, simulated swap and sample portfolio" width="100%"></a>
       <h3>KazWallet</h3>
-      <p>Browser-local educational Solana and Ethereum key derivation. Explore BIP-39 recovery and deterministic accounts using test phrases only. Not an audited wallet.</p>
+      <p>An animated multi-chain wallet concept with a fictional portfolio and swap previews, plus browser-local Solana and Ethereum test-key derivation. No real funds or transactions; not an audited wallet.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Cryptography</code></p>
       <p><a href="https://github.com/kazo-ai/kaz-wallet"><strong>Source</strong></a> &nbsp;·&nbsp; <a href="https://kaz-wallet.vercel.app/">Live demo ↗</a></p>
     </td>
@@ -56,14 +58,14 @@ A geospatial machine-learning study investigating how flood susceptibility model
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://kazo-folio-studio.vercel.app/"><img src="https://raw.githubusercontent.com/kazo-ai/folio-certificate-studio/main/docs/laurel-sample.png" alt="Example Folio certificate generated with fictional recipient details" width="100%"></a>
+      <a href="https://kazo-folio-studio.vercel.app/"><img src="https://raw.githubusercontent.com/kazo-ai/kazo-portfolio/84105c6b3f425b20de136b0d873b334148f39bde/docs/reels/folio-highlight.gif" alt="Folio animated highlight reel: certificate landing page, template gallery, and live editor" width="100%"></a>
       <h3>Folio</h3>
       <p>Local-first certificate studio with eight templates, live customization, high-resolution PDF and PNG exports, and CSV batch generation.</p>
       <p><code>JavaScript</code> <code>Canvas 2D</code> <code>PDF</code></p>
       <p><a href="https://github.com/kazo-ai/folio-certificate-studio"><strong>Source</strong></a> &nbsp;·&nbsp; <a href="https://kazo-folio-studio.vercel.app/">Live demo ↗</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://real-time-chat-app-frontend-one.vercel.app/"><img src="https://raw.githubusercontent.com/kazo-ai/-Real-Time-Chat-App-frontend/main/docs/relay-desktop.jpg" alt="Relay chat room entrance with the original interactive 3D avatar" width="100%"></a>
+      <a href="https://real-time-chat-app-frontend-one.vercel.app/"><img src="https://raw.githubusercontent.com/kazo-ai/kazo-portfolio/84105c6b3f425b20de136b0d873b334148f39bde/docs/reels/relay-highlight.gif" alt="Relay animated highlight reel: original 3D avatar and connected fictional demo conversation" width="100%"></a>
       <h3>Relay</h3>
       <p>Temporary real-time chat rooms with WebSocket messaging, invite links, participant counts and an original pointer-responsive 3D avatar.</p>
       <p><code>React</code> <code>Three.js</code> <code>WebSockets</code></p>
